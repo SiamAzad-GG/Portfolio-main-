@@ -1,0 +1,13 @@
+# Roadmap
+- [x] Build shared design system, background, navigation, motion controls, and persistent character
+- [x] Build Home and About sections
+- [x] Build animated Skills section
+- [x] Build Projects section and browser-local project data
+- [x] Build Contact and footer
+- [x] Build browser-only admin project manager
+- [x] Verify desktop, mobile, interactions, metadata, and preview health
+- [x] Add and verify medium-intensity cinematic 3D depth without changing existing content or layout
+- [x] Soften the TV character lower edge and synchronize centered About positioning
+- [x] Add and verify gentle bounce feedback across portfolio boxes
+- [ ] Add signature name and heading reveals, character signal, skill tracers, and magnetic actions
+- [ ] Verify signature motion and existing portfolio interactions

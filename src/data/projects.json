@@ -1,0 +1,100 @@
+[
+  {
+    "id": "todo",
+    "title": "ToDo",
+    "category": "App",
+    "description": "A modern productivity app with multiplayer-style social comparison, focus score and habit tracking.",
+    "longDescription": "A focused desktop productivity experience combining tasks, habits, and meaningful progress signals.",
+    "tags": [
+      "PyQt5",
+      "Python",
+      "SQLite"
+    ],
+    "thumbnail": "/covers/todo.webp",
+    "link": "#",
+    "showcase": true,
+    "visible": true,
+    "order": 0
+  },
+  {
+    "id": "poster-series",
+    "title": "Poster Series",
+    "category": "Design",
+    "description": "A collection of minimalist posters focused on motivation, mindset and self-improvement.",
+    "longDescription": "A curated series of conceptual typographic and visual storytelling posters \u00e2\u20ac\u201d featuring Emanation, Being Different Isn't The Solution, and 1984 (Big Brother Is Watching You).",
+    "tags": [
+      "Photoshop",
+      "Typography",
+      "Poster"
+    ],
+    "thumbnail": "/covers/poster-series.webp",
+    "link": "#",
+    "showcase": true,
+    "visible": true,
+    "order": 1
+  },
+  {
+    "id": "branding-design",
+    "title": "Branding Design",
+    "category": "Design",
+    "description": "Complete brand identity design for a modern creative studio, including logo, stationery and social media assets.",
+    "tags": [
+      "Photoshop",
+      "Illustrator",
+      "Branding"
+    ],
+    "thumbnail": "/covers/branding-design.webp",
+    "link": "#",
+    "showcase": true,
+    "visible": true,
+    "order": 2
+  },
+  {
+    "id": "video-edits",
+    "title": "Video Edits",
+    "category": "Editing",
+    "description": "Cinematic edits, reels and short videos with smooth transitions, color grading and storytelling.",
+    "tags": [
+      "Premiere Pro",
+      "After Effects",
+      "CapCut"
+    ],
+    "thumbnail": "/covers/video-edits.webp",
+    "link": "#",
+    "showcase": true,
+    "visible": true,
+    "order": 3
+  },
+  {
+    "id": "python-mini-projects",
+    "title": "Python Mini Projects",
+    "category": "Development",
+    "description": "Small projects to practice logic, problem solving and build real world skills.",
+    "tags": [
+      "Python",
+      "Tkinter",
+      "Scripts"
+    ],
+    "thumbnail": "/covers/python-mini-projects.webp",
+    "link": "#",
+    "showcase": false,
+    "visible": true,
+    "order": 4
+  },
+  {
+    "id": "logo-visualizer",
+    "title": "Logo Visualizer",
+    "category": "Design",
+    "description": "A tool to generate unique, modern logo concepts using AI, with customization options and live preview.",
+    "tags": [
+      "AI",
+      "React",
+      "Tailwind"
+    ],
+    "thumbnail": "/covers/logo-visualizer.webp",
+    "link": "#",
+    "showcase": false,
+    "visible": true,
+    "order": 5
+  }
+]
